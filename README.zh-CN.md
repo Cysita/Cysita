@@ -1,26 +1,25 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Cysita/Cysita/main/assets/rally-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Cysita/Cysita/main/assets/rally-light.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/Cysita/Cysita/main/assets/rally-light.svg" alt="Cysita，鼠标轨迹从球场划向一组相互遮挡的橙色和绿色圆点。">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Cysita/Cysita/main/assets/changan-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Cysita/Cysita/main/assets/changan-light.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/Cysita/Cysita/main/assets/changan-light.svg" alt="Cysita，一只纸燕飞过长安的城门与屋檐。">
 </picture>
 
-我喜欢把不容易说清的问题，做成能动手试的例子。 · [English](https://github.com/Cysita/Cysita/blob/main/README.md)
+**[English](https://github.com/Cysita/Cysita/blob/main/README.md)**
 
-### [赛程应变台](https://github.com/Cysita/fixture-rescue)
+### 方寸长安
 
-赛表已经发出，一片场地突然积水。五场比赛里有一场不能动。改排后，得通知哪些队伍和裁判？<br>
-[试一次 3 分钟封场演练](https://cysita.github.io/fixture-rescue/#pilot) · [English drill](https://cysita.github.io/fixture-rescue/#pilot-en)
+我在做一个可以走进去的个人网站。桥那头是茶肆，一只纸燕正穿过花窗。
 
-### [Scatter Veil](https://github.com/Cysita/scatter-veil)
+### 数学建模
 
-720 条记录里有一半是橙色的，为什么正着画、倒着画都只看见蓝点？<br>
-[打开散点图](https://cysita.github.io/scatter-veil/#demo=hidden-orange)，点一下 **Reveal orange**。
+我也在整理自己的数模工作流，想写清楚哪些假设会改变答案。比如在[赛程应变台](https://github.com/Cysita/fixture-rescue)的模拟赛程里，两张报名表上的“小北”是同一个人吗？
 
-### [Hoverpaths](https://github.com/Cysita/hoverpaths)
+如果是两个人，改两场就够了。如果是同一个人，两场比赛之间只有 35 分钟，休息要 25 分钟，转场还要 15 分钟。差了这 5 分钟，第三场也得跟着改。
 
-鼠标明明移到了正确的菜单项，页面怎么还报错了？<br>
-[回放这条轨迹](https://cysita.github.io/hoverpaths/errors.html#stale-diagonal) · **Playwright test** → **Download .spec.mjs** · [在本地复跑](https://github.com/Cysita/hoverpaths/blob/main/README.zh-CN.md#到达了目标途中有没有报错)
+[同名选手案例](https://cysita.github.io/fixture-rescue/#demo=identity) · [3 分钟封场演练](https://cysita.github.io/fixture-rescue/#pilot)
 
-> 我把报错单独记下来，起因是 [TDesign 的这个下拉菜单](https://github.com/Tencent/tdesign-vue-next/pull/7206#issuecomment-8113326353)。选项点对了，菜单也关了，可按下鼠标时抛了一次异常，清理时控制台又报了一次错。
+### 开源实验
 
-还可以试试 · [检查标题遮挡](https://cysita.github.io/hero-wrapcheck/) · [做一张遥控器纸罩](https://cysita.github.io/remote-cutout/) · [对照引文样式](https://cysita.github.io/csl-locale-check/)
+**[Scatter Veil](https://github.com/Cysita/scatter-veil)** · 720 条记录里有一半是橙色的，为什么两张图都只看见蓝点？[打开散点图](https://cysita.github.io/scatter-veil/#demo=hidden-orange)，点一下 **Reveal orange**。
+
+**[Hoverpaths](https://github.com/Cysita/hoverpaths)** · 鼠标明明移到了正确的菜单项，测试怎么还失败了？[回放这条轨迹](https://cysita.github.io/hoverpaths/errors.html#stale-diagonal) · [背后的 TDesign 案例](https://github.com/Tencent/tdesign-vue-next/pull/7206#issuecomment-8113326353)
